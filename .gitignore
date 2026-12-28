@@ -10,6 +10,7 @@ __pycache__/
 /build/
 hoi4-presence*/
 .venv/
+venv/
 
 # Written next to the executable, so running an entry point from source drops
 # one in src/entrypoints/.

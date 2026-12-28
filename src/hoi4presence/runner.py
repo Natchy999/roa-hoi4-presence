@@ -26,7 +26,7 @@ from hoi4presence.userconfig import ensureConfigFile
 
 logger = logging.getLogger(__name__)
 
-CLIENT_ID = "1021549599732809820"
+CLIENT_ID = "1587084607231103018"
 
 POLL_SECONDS = 30
 

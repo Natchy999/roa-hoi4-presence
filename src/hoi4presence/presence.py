@@ -48,12 +48,12 @@ IDEOLOGY_NAMES = {
     # "neutrality": "Non-Aligned",
     # Not in the base game; some mods use it, and the wiki has the icon.
     # "anarchism": "Anarchist",
-    "fandong": "fandong",
-    "guli": "guli",
+    "fandong": "Radicalism",
+    "guli": "Isolationism",
     "neworder": "neworder",
-    "oldgenso": "oldgenso",
-    "oldorder": "oldorder",
-    "qinwai": "qinwai",
+    "oldgenso": "Illusionism",
+    "oldorder": "Traditionalism",
+    "qinwai": "Reformism",
 }
 
 
