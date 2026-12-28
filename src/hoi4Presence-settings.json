@@ -1,0 +1,16 @@
+{
+  "_help": "Discord presence settings. Save the file and Discord updates within a minute.",
+  "show_mods": true,
+  "_help_mod_line": "\"auto\": the overhaul (The Fire Rises, The Road to 56...) and its submods by name, then a count of the others (\"The Road to 56 + Road to 56 : Expanded + 8 mods\"). \"all\": every mod by name.",
+  "mod_line": "auto",
+  "_help_pinned_mods": "In \"auto\" mode, mods to name anyway instead of counting them.",
+  "pinned_mods": [],
+  "_help_hidden_mods": "Mods never shown nor counted, by their exact launcher name.",
+  "hidden_mods": [],
+  "_help_mod_names": "Shorter names for mods: \"Full launcher name\": \"Short name\".",
+  "mod_names": {},
+  "_help_status_text": "What Discord shows after \"Playing\" next to your name in the member list: \"game\" (Hearts of Iron IV) or \"country\".",
+  "status_text": "game",
+  "_help_countries": "Override a country by its three-letter tag: \"TAG\": {\"name\": \"...\", \"flag\": \"https://....png\"}. Both fields are optional.",
+  "countries": {}
+}

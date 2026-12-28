@@ -20,8 +20,8 @@ IRONMAN_IMAGE = "ironman"
 # The game's own "unknown ideology" icon, shown for an ideology added by a mod.
 UNKNOWN_IDEOLOGY_IMAGE = "unknown-ideology"
 
-IDLE_DETAILS = "Preparing for war..."
-LOGO_TEXT = "thiaudiott/hoi4-presence on Github!"
+IDLE_DETAILS = "Attempting to vanish..."
+LOGO_TEXT = "Natchy999/roa-hoi4-presence on Github! (fork of thiaudiott/hoi4-presence)"
 
 SEPARATOR = " · "
 
@@ -32,22 +32,28 @@ FIELD_MAX = 128
 
 # Save value -> the difficulty name the game's own menu uses.
 DIFFICULTY_NAMES = {
-    "very_easy": "Civilian",
-    "easy": "Recruit",
-    "normal": "Regular",
-    "hard": "Veteran",
-    "very_hard": "Elite",
+    "very_easy": "Noob",
+    "easy": "Easy",
+    "normal": "Normal",
+    "hard": "Hard",
+    "very_hard": "Lunatic",
 }
 
 # Save value -> the ideology name the game uses. Each of these keys doubles as
 # the portal asset key for its badge, mirrored in assets/ideologies/.
 IDEOLOGY_NAMES = {
-    "fascism": "Fascist",
-    "democratic": "Democratic",
-    "communism": "Communist",
-    "neutrality": "Non-Aligned",
+    # "fascism": "Fascist",
+    # "democratic": "Democratic",
+    # "communism": "Communist",
+    # "neutrality": "Non-Aligned",
     # Not in the base game; some mods use it, and the wiki has the icon.
-    "anarchism": "Anarchist",
+    # "anarchism": "Anarchist",
+    "fandong": "fandong",
+    "guli": "guli",
+    "neworder": "neworder",
+    "oldgenso": "oldgenso",
+    "oldorder": "oldorder",
+    "qinwai": "qinwai",
 }
 
 

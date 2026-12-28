@@ -12,8 +12,8 @@ from hoi4presence.countries import DEFAULT_LARGE_IMAGE
 
 # Tags that deliberately reuse another country's flag, with the reason.
 ALLOWED_SHARED_FLAGS = {
-    "BAS": "British Antilles intentionally uses the UK flag",
-    "USB": "Unaligned States of America intentionally uses the US flag",
+    # "BAS": "British Antilles intentionally uses the UK flag",
+    # "USB": "Unaligned States of America intentionally uses the US flag",
 }
 
 # Tags that deliberately share a display name.
@@ -21,7 +21,7 @@ ALLOWED_SHARED_NAMES = {"France": {"FRA", "VIC"}}
 
 # Flags that are neither an uploaded asset key nor a normal image URL.
 ALLOWED_NON_IMAGE_URLS = {
-    "KHA": "only image found for Khakassia is a .gif",
+    # "KHA": "only image found for Khakassia is a .gif",
 }
 
 
